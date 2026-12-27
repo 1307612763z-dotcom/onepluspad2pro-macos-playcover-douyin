@@ -1,0 +1,10 @@
+# Never commit the modified IPA, Apple binaries, signing material, or backups.
+*.ipa
+*.dmg
+*.p12
+*.mobileprovision
+*.provisionprofile
+PlayCover.app/
+PlayTools.framework/
+backups/
+.DS_Store
